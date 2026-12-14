@@ -19,7 +19,7 @@ export const addonSaleDescription: INodeProperties[] = [
       {
         name: "List by Time Range",
         value: actionAddonSaleGetRange,
-        action: 'List standalone and add on sales by time range',
+        action: 'List standalone add on sales by time range',
         description: "List standalone retail/POS sales, booking add-on item sales, and charges (Peek SoldItem, SI-…) by purchase date. These are not bookings and never appear in the Booking operations.",
         routing: {
           request: {

@@ -95,13 +95,13 @@
 
 ---
 
-### Standalone & Add-On Sales
+### Standalone Add-On Sale
 
 Peek `SoldItem` sales (display id `SI-…`): standalone retail/POS sales, booking add-on item sales, and charges. These are **not** bookings and never appear in the Booking operations — this is the only way to read them (e.g. revenue reconciliation).
 
 | Action | Description | Parameters |
 |--------|-------------|------------|
-| List by Time Range | List standalone and add-on sales by purchase date | `startTime` (required): dateTime — inclusive lower bound of the purchase-date range<br>`endTime` (required): dateTime — inclusive upper bound; `startTime` must be before `endTime` and the span must be ≤ 28 days (else 400 `DATE_RANGE_TOO_LARGE`)<br>`noSensitiveCustomerData` (optional): boolean — when on, suppresses primary-guest PII (name/email/phone come back empty/null) |
+| List by Time Range | List standalone add-on sales by purchase date | `startTime` (required): dateTime — inclusive lower bound of the purchase-date range<br>`endTime` (required): dateTime — inclusive upper bound; `startTime` must be before `endTime` and the span must be ≤ 28 days (else 400 `DATE_RANGE_TOO_LARGE`)<br>`noSensitiveCustomerData` (optional): boolean — when on, suppresses primary-guest PII (name/email/phone come back empty/null) |
 
 ---
 

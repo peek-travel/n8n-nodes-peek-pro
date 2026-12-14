@@ -90,7 +90,7 @@ export class PeekPro implements INodeType {
 						value: resourceReseller,
 					},
 					{
-						name: 'Standalone & Add-On Sale',
+						name: 'Standalone Add-On Sale',
 						value: resourceAddonSale,
 					},
 					{
