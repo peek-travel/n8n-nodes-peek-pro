@@ -6,6 +6,7 @@ import { bookingDescription } from './resources/booking';
 import { timeslotDescription } from './resources/timeslot';
 import {
 	resourceAccount,
+	resourceAddonSale,
 	resourceCustomQuestion,
 	resourceDailyNote,
 	resourceLog,
@@ -23,6 +24,7 @@ import { promoCodeDescription } from './resources/promoCode';
 import { membershipDescription } from './resources/membership';
 import { logDescription } from './resources/log';
 import { customQuestionDescription } from './resources/customQuestion';
+import { addonSaleDescription } from './resources/addonSale';
 
 export class PeekPro implements INodeType {
 	description: INodeTypeDescription = {
@@ -88,6 +90,10 @@ export class PeekPro implements INodeType {
 						value: resourceReseller,
 					},
 					{
+						name: 'Standalone Add-On Sale',
+						value: resourceAddonSale,
+					},
+					{
 						name: 'Timeslot',
 						value: resourceTimeslot,
 					},
@@ -109,6 +115,7 @@ export class PeekPro implements INodeType {
 			...membershipDescription,
 			...logDescription,
 			...customQuestionDescription,
+			...addonSaleDescription,
 		],
 	};
 }
