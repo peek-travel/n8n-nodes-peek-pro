@@ -63,6 +63,7 @@ export const bookingDescription: INodeProperties[] = [
               email: '={{$parameter["email"]}}',
               searchString: '={{$parameter["searchString"]}}',
               includeGuests: '={{$parameter["includeGuests"]}}',
+              includeAddons: '={{$parameter["includeAddons"]}}',
             },
           },
         },
@@ -79,6 +80,7 @@ export const bookingDescription: INodeProperties[] = [
             qs: {
               timeslotId: '={{$parameter["timeslotId"]}}',
               includeGuests: '={{$parameter["includeGuests"]}}',
+              includeAddons: '={{$parameter["includeAddons"]}}',
             },
           },
         },
@@ -94,6 +96,7 @@ export const bookingDescription: INodeProperties[] = [
             url: '=/bookings/{{$parameter.bookingId}}',
             qs: {
               includeGuests: '={{$parameter["includeGuests"]}}',
+              includeAddons: '={{$parameter["includeAddons"]}}',
             },
           },
         },
@@ -291,6 +294,7 @@ export const bookingDescription: INodeProperties[] = [
               markBookingAsPaid: '={{$parameter["markBookingAsPaid"]}}',
               partialPaymentAmount: '={{$parameter["partialPaymentAmount"]}}',
               parentOrderId: '={{$parameter["parentOrderId"]}}',
+              resellerId: '={{ $parameter["resellerId"].trim() ? $parameter["resellerId"].trim() : undefined }}',
               promoCode: '={{ $parameter["promoCode"].trim() ? $parameter["promoCode"].trim() : undefined }}',
               listPrice: '={{ $parameter["listPrice"] ? $parameter["listPrice"] : undefined }}',
               customQuestionAnswers:

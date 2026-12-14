@@ -9,6 +9,7 @@ export const resourcePromoCode = 'promoCode';
 export const resourceMembership = 'membership';
 export const resourceLog = 'log';
 export const resourceCustomQuestion = 'customQuestion';
+export const resourceAddonSale = 'addonSale';
 
 export const actionBookingGetOne = 'get: booking';
 export const actionBookingGetRange = 'getMany: bookings (dates)';
@@ -57,3 +58,5 @@ export const actionMembershipCreate = 'create: membership';
 export const actionLogCreate = 'create: log';
 
 export const actionCustomQuestionGetAll = 'getAll: custom questions';
+
+export const actionAddonSaleGetRange = 'getMany: addon sales (dates)';
